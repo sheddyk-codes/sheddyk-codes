@@ -16,6 +16,10 @@
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+## Words to Code By
+
+![Random Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
 ## Connect with Me
 
 [![Email](https://img.shields.io/badge/-Email-8F00FF?style=flat-square&logo=gmail&logoColor=white)](mailto:sheddyahoo@gmail.com)
