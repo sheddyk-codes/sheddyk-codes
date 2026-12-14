@@ -1,8 +1,18 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:B57EDC,100:DCC6F0&height=200&section=header&text=Sheddy's%20Build%20Corner&fontColor=2E1A47&fontSize=42&fontAlignY=35)
+![Sheddy](./banner.svg)
 
-![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=800&color=B57EDC&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Sheddy+%F0%9F%91%8B;Turning+bugs+into+lessons+%F0%9F%90%9B)
+[![GitHub](https://img.shields.io/badge/GITHUB-SHEDDYK--CODES-8E4FC6?style=for-the-badge&logo=github&logoColor=white&labelColor=4B4453)](https://github.com/sheddyk-codes)
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-8E4FC6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=4B4453)](https://www.linkedin.com/in/481393391)
+
+[![Email](https://img.shields.io/badge/EMAIL-SAY_HELLO-8E4FC6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=4B4453)](mailto:sheddyahoo@gmail.com)
+
+---
+
+### `$ whoami`
+
+**Learning web development, one project at a time**
 
 </div>
 
@@ -13,11 +23,6 @@
 - Picking up React and TypeScript
 - Building projects solo and with others
 - Every project is a chance to figure out something new
-
-## 🌐 Socials
-
-[![Email](https://img.shields.io/badge/-Email-C77DFF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sheddyahoo@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-C77DFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/481393391)
 
 ## 💻 Tech Stack
 
