@@ -1,8 +1,8 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:8F00FF,100:FF5FA2&height=200&section=header&text=Sheddy's%20Build%20Corner&fontColor=ffffff&fontSize=42&fontAlignY=35)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:B57EDC,100:DCC6F0&height=200&section=header&text=Sheddy's%20Build%20Corner&fontColor=2E1A47&fontSize=42&fontAlignY=35)
 
-![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=800&color=8F00FF&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Sheddy+%F0%9F%91%8B;Let%27s+build+and+connect+%F0%9F%8C%B8)
+![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=800&color=B57EDC&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Sheddy+%F0%9F%91%8B;Turning+bugs+into+lessons+%F0%9F%90%9B)
 
 </div>
 
@@ -98,6 +98,6 @@ Permission denied: try positive affirmations ✨
 
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:FF5FA2,100:8F00FF&height=100&section=footer)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:DCC6F0,100:B57EDC&height=100&section=footer)
 
 </div>
