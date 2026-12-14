@@ -4,7 +4,7 @@
 
 [![GitHub](https://img.shields.io/badge/GITHUB-SHEDDYK--CODES-8E4FC6?style=for-the-badge&logo=github&logoColor=white&labelColor=4B4453)](https://github.com/sheddyk-codes)
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-8E4FC6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=4B4453)](https://www.linkedin.com/in/481393391)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-8E4FC6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=4B4453)](https://www.linkedin.com/in/shedrin-kairu-481393391)
 
 [![Email](https://img.shields.io/badge/EMAIL-SAY_HELLO-8E4FC6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=4B4453)](mailto:sheddyahoo@gmail.com)
 
