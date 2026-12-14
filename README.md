@@ -6,23 +6,20 @@
 
 </div>
 
-## About Me
+## 💫 About Me
 
-> Still early in my journey, learning by building — HTML, CSS, JavaScript,
-> Python (Flask), and picking up React/TypeScript along the way.
-> Every project is a chance to figure out something new.
+- 💻 Learning web development by building
+- 🎯 Working with HTML, CSS, JavaScript and Python (Flask)
+- ⚛️ Picking up React and TypeScript
+- 🤝 Building projects solo and with others
+- 🚀 Every project is a chance to figure out something new
 
-## 👾 Player Stats
+## 🌐 Socials
 
-```js
-const sheddy = {
-  playing: "web development",
-  unlocking: ["React", "TypeScript"],
-  sideQuest: "surviving written syntax exams 📝",
-};
-```
+[![Email](https://img.shields.io/badge/-Email-8F5FBF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sheddyahoo@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-8F5FBF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/481393391)
 
-## Skills
+## 💻 Tech Stack
 
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/-CSS-663399?style=for-the-badge&logo=css&logoColor=white)
@@ -31,68 +28,19 @@ const sheddy = {
 [![Java](https://img.shields.io/badge/-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com)
 ![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Flask](https://img.shields.io/badge/-Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 🗺️ Quest Log
+## 📊 GitHub Stats
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### 💸 Ledger
-An expense tracker, so the money stops vanishing mysteriously.
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sheddyk-codes&theme=dracula)
+![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sheddyk-codes&theme=dracula)
 
-[Explore →](https://github.com/sheddyk-codes?tab=repositories)
+![Streak](https://streak-stats.demolab.com/?user=sheddyk-codes&background=1A1426&border=B57EDC&ring=B57EDC&fire=DCC6F0&currStreakNum=DCC6F0&currStreakLabel=B57EDC&sideNums=DCC6F0&sideLabels=DCC6F0&dates=9C8BB5)
 
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ NetGuard
-Network threat monitoring dashboard. My part: the React/TypeScript frontend.
-
-[Explore →](https://github.com/sheddyk-codes?tab=repositories)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎨 Portfolio
-My little corner of the internet, built with HTML, CSS and JS.
-
-[Explore →](https://github.com/sheddyk-codes?tab=repositories)
-
-</td>
-<td width="50%" valign="top">
-
-### 🍳 Cooking Next
-A food ordering site for students. Smocha, but make it digital.
-
-*Idea stage*
-
-</td>
-</tr>
-</table>
-
-## Words to Code By
-
-![Random Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-## 💻 Terminal
-
-```console
-sheddy@github:~$ whoami
-learner, builder, professional bug finder (unpaid)
-
-sheddy@github:~$ git status
-On branch learning
-Changes to be committed:
-  new skill:   React
-  new skill:   TypeScript
-
-sheddy@github:~$ sudo make code-work
-Permission denied: try positive affirmations ✨
-```
+</div>
 
 *Currently trying to convince my code to work using positive affirmations.* 🎀✨
 
