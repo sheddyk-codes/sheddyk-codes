@@ -8,7 +8,11 @@
 
 ## About Me
 
-Learning web development by building. I work with HTML, CSS, JavaScript and Python (Flask), and I'm picking up React and TypeScript along the way. I build projects solo and with others, and every one is a chance to figure out something new.
+- Learning web development by building
+- Working with HTML, CSS, JavaScript and Python (Flask)
+- Picking up React and TypeScript
+- Building projects solo and with others
+- Every project is a chance to figure out something new
 
 ## 🌐 Socials
 
